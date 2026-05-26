@@ -1,0 +1,14 @@
+C:\Users\nguye\RiderProjects\MoneyTransfer\MoneyTransfer\bin\Debug\net9.0\MoneyTransfer.exe
+C:\Users\nguye\RiderProjects\MoneyTransfer\MoneyTransfer\bin\Debug\net9.0\MoneyTransfer.deps.json
+C:\Users\nguye\RiderProjects\MoneyTransfer\MoneyTransfer\bin\Debug\net9.0\MoneyTransfer.runtimeconfig.json
+C:\Users\nguye\RiderProjects\MoneyTransfer\MoneyTransfer\bin\Debug\net9.0\MoneyTransfer.dll
+C:\Users\nguye\RiderProjects\MoneyTransfer\MoneyTransfer\bin\Debug\net9.0\MoneyTransfer.pdb
+C:\Users\nguye\RiderProjects\MoneyTransfer\MoneyTransfer\obj\Debug\net9.0\MoneyTransfer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nguye\RiderProjects\MoneyTransfer\MoneyTransfer\obj\Debug\net9.0\MoneyTransfer.AssemblyInfoInputs.cache
+C:\Users\nguye\RiderProjects\MoneyTransfer\MoneyTransfer\obj\Debug\net9.0\MoneyTransfer.AssemblyInfo.cs
+C:\Users\nguye\RiderProjects\MoneyTransfer\MoneyTransfer\obj\Debug\net9.0\MoneyTransfer.csproj.CoreCompileInputs.cache
+C:\Users\nguye\RiderProjects\MoneyTransfer\MoneyTransfer\obj\Debug\net9.0\MoneyTransfer.dll
+C:\Users\nguye\RiderProjects\MoneyTransfer\MoneyTransfer\obj\Debug\net9.0\refint\MoneyTransfer.dll
+C:\Users\nguye\RiderProjects\MoneyTransfer\MoneyTransfer\obj\Debug\net9.0\MoneyTransfer.pdb
+C:\Users\nguye\RiderProjects\MoneyTransfer\MoneyTransfer\obj\Debug\net9.0\MoneyTransfer.genruntimeconfig.cache
+C:\Users\nguye\RiderProjects\MoneyTransfer\MoneyTransfer\obj\Debug\net9.0\ref\MoneyTransfer.dll
